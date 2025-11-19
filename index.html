@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India's Mystifying Wonders: Enhanced Design</title>
+    <!-- Load Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for aesthetic elements -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom Font and Base Styling */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        :root {
+            --color-dark-bg: #030712; 
+            --color-primary: #10b981; /* Emerald 500 */
+            --color-accent: #0ea5e9; /* Sky 500 */
+        }
+        body {
+            background-color: var(--color-dark-bg) !important; 
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            color: #e2e8f0; /* Slate 200 */
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+            overflow-x: hidden; 
+        }
+
+        /* --- HIGH-PERFORMANCE CANVAS BACKGROUND --- */
+        #particleCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -10;
+            opacity: 0.7;
+        }
+
+        /* --- Glassmorphism / Content Card Styles --- */
+        .glass-card {
+            background-color: rgba(15, 23, 42, 0.75); 
+            backdrop-filter: blur(15px); 
+            border: 1px solid rgba(71, 85, 105, 0.4); 
+            transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+        
+        /* Premium Hover Effect */
+        .glass-card:hover {
+            transform: translateY(-4px);
+            border: 1px solid var(--color-primary);
+            box-shadow: 0 20px 60px rgba(16, 185, 129, 0.25), 0 0 25px rgba(16, 185, 129, 0.5); 
+        }
+
+        /* --- SCROLL ANIMATION (AOS) STYLES --- */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(70px);
+            transition: opacity 1.3s cubic-bezier(0.2, 0.8, 0.2, 1), transform 1.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .fade-in-up.in-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Image container style */
+        .placeholder-img {
+            min-height: 250px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #0f172a; 
+            border: 1px solid #334155;
+            color: #94a3b8;
+            font-size: 1.25rem;
+            text-align: center;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            position: relative;
+            /* Ensure cover is the default for all */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0.85;
+            transition: opacity 0.3s;
+        }
+        .placeholder-img:hover {
+            opacity: 1;
+        }
+
+        /* Specific style for Glowing Waters section */
+        #bioluminescence-section {
+            background: linear-gradient(135deg, rgba(5, 46, 22, 0.95), rgba(13, 22, 37, 0.95));
+            border-color: #34d399;
+            box-shadow: 0 0 50px rgba(52, 211, 153, 0.6); /* Green glow effect */
+        }
+        #bioluminescence-section:hover {
+             box-shadow: 0 0 80px rgba(52, 211, 153, 0.9); /* Brighter glow on hover */
+             transform: scale(1.005);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <!-- HIGH-PERFORMANCE CANVAS PARTICLE SYSTEM -->
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+        <!-- HEADER: Dramatic and Modern -->
+        <header class="text-center py-24 sm:py-36 mb-24 rounded-[3rem] glass-card shadow-2xl shadow-emerald-900/70 overflow-hidden" style="z-index: 50;">
+            <!-- Title with layered gradient and tracking -->
+            <h1 class="text-6xl sm:text-8xl font-black tracking-tighter mb-4 text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-emerald-300 to-lime-300 uppercase leading-none">
+                India's Mystique
+            </h1>
+            <h2 class="text-2xl sm:text-4xl font-light text-slate-300 max-w-4xl mx-auto italic">
+                The Seven Wonders of Natural Phenomena
+            </h2>
+            <div class="mt-10 mx-auto w-24 h-1.5 bg-gradient-to-r from-cyan-500 to-emerald-500 rounded-full"></div>
+        </header>
+
+        <main class="space-y-36 pb-20">
+            
+            <!-- 1. THE VALLEY OF FLOWERS, UTTARAKHAND - Botanical & Vibrant Stat Card Layout -->
+            <section class="p-6 sm:p-14 rounded-3xl glass-card fade-in-up">
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-8 pb-4 text-emerald-400 border-b-4 border-emerald-500/50 flex items-center">
+                    <i data-lucide="flower" class="w-8 h-8 mr-4 text-pink-400"></i>
+                    <span class="text-cyan-500 mr-3 text-4xl">1.</span> Valley of Flowers
+                </h2>
+                
+                <div class="placeholder-img h-64 mb-10 shadow-xl" 
+                    style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/0f/Valley-of-Flowers.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                    <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-lg">Botanical Wonderland</p>
+                </div>
+
+                <p class="mb-10 text-slate-300 text-lg font-light border-l-4 border-pink-400 pl-4">
+                    The Valley of Flowers is an eye-catching **spectacle** with around **600 species of exotic flowers**, including orchids, poppies, primulas, marigold, daisies, and anemones. It is a place where nature blooms in its full glory offering an attractive view.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 border-t border-slate-700 pt-6">
+                    <div class="p-5 rounded-xl bg-pink-900/30 border-t-4 border-pink-400 text-center transition duration-300 hover:bg-pink-900/50">
+                        <p class="text-5xl font-black text-pink-300 mb-2">600+</p>
+                        <p class="text-sm font-semibold uppercase tracking-widest text-pink-200">Flower Species</p>
+                    </div>
+                    <div class="p-5 rounded-xl bg-blue-900/30 border-t-4 border-blue-400 text-center transition duration-300 hover:bg-blue-900/50">
+                        <p class="text-5xl font-black text-blue-300 mb-2">Rare</p>
+                        <p class="text-sm font-semibold uppercase tracking-widest text-blue-200">Himalayan Wildlife</p>
+                    </div>
+                    <div class="p-5 rounded-xl bg-lime-900/30 border-t-4 border-lime-400 text-center transition duration-300 hover:bg-lime-900/50">
+                        <p class="text-5xl font-black text-lime-300 mb-2">UNESCO</p>
+                        <p class="text-sm font-semibold uppercase tracking-widest text-lime-200">World Heritage Site</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. THE LIVING ROOT BRIDGES, MEGHALAYA - Asymmetrical/Bio-engineering Layout -->
+            <section class="p-6 sm:p-14 rounded-3xl glass-card fade-in-up">
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-8 pb-4 text-emerald-400 border-b-4 border-emerald-500/50 flex items-center">
+                    <i data-lucide="git-branch" class="w-8 h-8 mr-4 text-amber-400"></i>
+                    <span class="text-cyan-500 mr-3 text-4xl">2.</span> Living Root Bridges
+                </h2>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                    <!-- Right Column: Image -->
+                    <div class="lg:col-span-1 order-1 lg:order-2">
+                        <div class="placeholder-img h-full min-h-[350px] shadow-2xl" 
+                             style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/1c/Living-Root-Bridge.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                            <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-lg rotate-12">Bio-Engineering</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Left Column: Text and Facts -->
+                    <div class="lg:col-span-2 space-y-8 order-2 lg:order-1">
+                        <p class="text-slate-300 text-lg font-light border-l-4 border-amber-400 pl-4">
+                            These incredible bridges are feats of ingenious, **Indigenous bio-engineering**—built without cement, stone, or concrete. They are made of intertwined roots of the **Ficus elastica** (Indian Rubber Tree). This was an innovative solution to crossing waterways during heavy monsoons, where wooden bridges proved futile.
+                        </p>
+                        <!-- Fact Block with Icon List -->
+                        <div class="p-6 rounded-xl bg-slate-700/60 border border-amber-500/50">
+                            <h3 class="text-xl font-bold text-amber-400 mb-4 flex items-center">
+                                <i data-lucide="layers-3" class="w-6 h-6 mr-3"></i> Durable Architecture
+                            </h3>
+                            <ul class="list-none space-y-3 text-base text-slate-200">
+                                <li class="flex items-start">
+                                    <i data-lucide="zap" class="w-4 h-4 mt-1 mr-3 text-amber-300 flex-shrink-0"></i>
+                                    <span>**Enduring Strength:** Under ideal conditions, a root bridge is thought to be able to persist for **hundreds of years**.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-lucide="maximize" class="w-4 h-4 mt-1 mr-3 text-amber-300 flex-shrink-0"></i>
+                                    <span>**Scale:** The longest known living root bridge is a whopping **175 feet** in length.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-lucide="smile" class="w-4 h-4 mt-1 mr-3 text-amber-300 flex-shrink-0"></i>
+                                    <span>**Cultural Significance:** They symbolize the deep relationship and knowledge the local people have over their region.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. THE LONAR CRATER LAKE, MAHARASHTRA - Crater Impact Layout -->
+            <section class="p-6 sm:p-14 rounded-3xl glass-card fade-in-up">
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-8 pb-4 text-emerald-400 border-b-4 border-emerald-500/50 flex items-center">
+                    <i data-lucide="circle-dot" class="w-8 h-8 mr-4 text-red-500"></i>
+                    <span class="text-cyan-500 mr-3 text-4xl">3.</span> Lonar Crater Lake
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <!-- Text and Origin -->
+                    <div class="space-y-6">
+                        <div class="p-6 rounded-xl bg-red-900/30 border-l-4 border-red-500 shadow-lg transition duration-300 hover:scale-[1.02]">
+                            <h3 class="text-2xl font-bold text-red-400 mb-2">Celestial Impact</h3>
+                            <p class="text-base text-slate-200">
+                                This geological wonder came into existence when a **colossal meteorite**, blazing at an extremely high speed, crashed into the Earth. It is the **only crater in India** formed in **basaltic rock** by a meteorite impact.
+                            </p>
+                        </div>
+                        <p class="text-slate-300 text-lg font-light border-l-4 border-red-300 pl-4 italic">
+                            The crater’s perfectly circular depression cradles a unique **saline lake** at its core, creating a striking visual contrast against the surrounding rugged terrain. It ranks as the **third largest** of its kind in the world.
+                        </p>
+                    </div>
+                    
+                    <!-- Image with Radial Effect (Responsive fix applied via w-80 h-80 max-w-full) -->
+                    <div class="placeholder-img w-80 h-80 max-w-full min-h-0 shadow-2xl border-2 border-red-500/50 mx-auto" 
+                        style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/19/Lonar_Crater_Lake%2C_Maharashtra%2C_India-10.jpg'); 
+                               border-radius: 50%; 
+                               background-size: cover; 
+                               background-position: center;
+                               background-repeat: no-repeat;
+                               overflow: hidden;">
+                        <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-full">Impact Site</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 4. MAGNETIC HILLS IN LEH DISTRICT, LADAKH - Directional/Flow Layout -->
+            <section class="p-6 sm:p-14 rounded-3xl glass-card fade-in-up">
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-8 pb-4 text-emerald-400 border-b-4 border-emerald-500/50 flex items-center">
+                    <i data-lucide="trending-up" class="w-8 h-8 mr-4 text-sky-400"></i>
+                    <span class="text-cyan-500 mr-3 text-4xl">4.</span> Magnetic Hills
+                </h2>
+                
+                <div class="placeholder-img h-64 mb-10 shadow-xl" 
+                     style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/13/Magnetic_Hill%2C_Ladakh.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                    <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-lg">Defying Gravity</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="md:col-span-2 space-y-4">
+                        <p class="text-slate-300 text-lg font-light border-l-4 border-sky-400 pl-4">
+                            Lying about 30 km from Leh, the Magnetic Hill is a fascinating sight where **gravity takes a backseat**. It's marked by a yellow signboard instructing visitors to park in a specific white box on the road.
+                        </p>
+                        <p class="text-base text-slate-400 italic pl-4">
+                            When vehicles are parked at this spot in neutral gear, they surprisingly begin moving forward at a speed of almost **20km/h**, a sight that has left tourists in disbelief for years.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-xl bg-sky-900/30 border-t-4 border-sky-400 space-y-3 text-center transition duration-300 hover:bg-sky-900/50">
+                        <i data-lucide="eye" class="w-8 h-8 mx-auto text-sky-300"></i>
+                        <h3 class="font-semibold text-sky-300 text-lg">The Illusion</h3>
+                        <p class="text-xs text-slate-300">
+                            The phenomenon is caused by the peculiar **alignment of surrounding slopes and the horizon line**, which makes a downhill slope appear to be an uphill climb (an optical illusion).
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 5. GLOWING WATERS OF KERALA (BIOLUMINESCENCE) - Neon Glow Layout -->
+            <section id="bioluminescence-section" class="p-6 sm:p-14 rounded-3xl fade-in-up transition duration-500">
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-8 pb-4 text-lime-300 border-b-4 border-lime-500/50 flex items-center">
+                    <i data-lucide="sparkles" class="w-8 h-8 mr-4 text-yellow-300 animate-pulse"></i>
+                    <span class="text-green-300 mr-3 text-4xl">5.</span> Glowing Waters of Kerala
+                </h2>
+                
+                <div class="placeholder-img h-64 mb-10 border-green-400 border-dashed shadow-2xl shadow-green-700/50" 
+                     style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/e6/Bioluminescent_Plankton_Maldives.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; opacity: 1;">
+                    <p class="font-bold text-white text-xl p-4 bg-black/70 rounded-lg shadow-2xl">Bioluminescence</p>
+                </div>
+
+                <div class="text-center p-6 rounded-xl bg-black/50 border-2 border-lime-400 shadow-inner shadow-lime-500/50">
+                    <p class="text-2xl font-bold text-lime-300 mb-4">
+                        Magically Glowing Backwaters at Night
+                    </p>
+                    <p class="text-xl text-slate-100 italic">
+                        In the serene backwaters of **Kumbalangi village**, one can witness magically glowing waters at night. This phenomenon is called **bioluminescence**, and is caused by a high concentration of **micro-planktons** in the water.
+                    </p>
+                    <p class="text-base text-slate-300 mt-4 border-t border-slate-700 pt-3">
+                        Kumbalangi has embraced this beautiful sight, becoming a well-known eco-tourism village in India, where visitors can acquaint themselves with local cuisine and culture.
+                    </p>
+                </div>
+            </section>
+            
+            <!-- 6. THE SUNDARBANS (MANGROVES) - Dense Ecosystem Layout -->
+            <section class="p-6 sm:p-14 rounded-3xl glass-card fade-in-up">
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-8 pb-4 text-emerald-400 border-b-4 border-emerald-500/50 flex items-center">
+                    <i data-lucide="trees" class="w-8 h-8 mr-4 text-teal-500"></i>
+                    <span class="text-cyan-500 mr-3 text-4xl">6.</span> The Sundarbans Mangroves
+                </h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-stretch">
+                    <div class="space-y-6">
+                        <p class="text-slate-300 text-lg font-light border-l-4 border-teal-500 pl-4">
+                            The Sundarbans is a rare type of forest called a **mangrove forest**, where trees take root under water in the low-oxygen soil of a coastal zone. Spread over 1,400 kms in West Bengal, its name is derived from the plentiful **Sundari trees**.
+                        </p>
+                        <div class="p-5 rounded-xl bg-slate-700/60 border border-teal-500/50 h-full">
+                            <h3 class="text-xl font-bold text-teal-400 mb-2">Key Geographic Context</h3>
+                            <p class="text-base text-slate-200">
+                                The forest lies in the delta of major rivers, including the **Ganga, the Brahmaputra, and the Meghna**, making it a critical ecological zone and habitat for threatened species.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FIX: Added 'relative' class to contain the absolute overlay -->
+                    <div class="relative p-6 rounded-xl bg-teal-900/40 border-2 border-teal-400 space-y-4 shadow-xl"
+                         style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/5/5c/Sundarbans_Tiger_Reserve.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                        <!-- Overlay for Text Readability -->
+                        <div class="absolute inset-0 bg-teal-900/70 rounded-lg"></div>
+                        <h3 class="font-semibold text-teal-300 text-2xl text-center mb-3 border-b border-teal-700 pb-2 relative z-10">Coastal Resilience</h3>
+                        <div class="flex items-start space-x-4 relative z-10">
+                            <i data-lucide="water" class="w-6 h-6 mt-1 text-teal-300 flex-shrink-0"></i>
+                            <p class="text-base text-slate-100">
+                                **Erosion Control:** The mangrove roots slow down the movement of tidal waters, which helps stabilize the coastline and significantly **reduces erosion**.
+                            </p>
+                        </div>
+                        <div class="flex items-start space-x-4 relative z-10">
+                            <i data-lucide="cat" class="w-6 h-6 mt-1 text-teal-300 flex-shrink-0"></i>
+                            <p class="text-base text-slate-100">
+                                **Biodiversity Hotspot:** It's home to an extensive range of fauna, most notably the majestic **Bengal tiger**, along with the estuarine crocodile and Indian python.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. THE INVISIBLE CHANDIPUR BEACH, ODISHA - Disappearing/Reappearing Layout -->
+            <section class="p-6 sm:p-14 rounded-3xl glass-card fade-in-up">
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-8 pb-4 text-emerald-400 border-b-4 border-emerald-500/50 flex items-center">
+                    <i data-lucide="moon-star" class="w-8 h-8 mr-4 text-indigo-400"></i>
+                    <span class="text-cyan-500 mr-3 text-4xl">7.</span> Invisible Chandipur Beach
+                </h2>
+                
+                <div class="placeholder-img h-64 mb-10 shadow-xl" 
+                     style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/f5/Chandipur_Sea_Shore.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                    <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-lg">Hide-and-Seek Sea</p>
+                </div>
+
+                <p class="text-slate-300 text-xl font-light mb-10 border-l-4 border-indigo-400 pl-4">
+                    The Chandipur Beach is known for its unique feature of playing **hide-and-seek** with its visitors—a sea that disappears and reappears daily! This unusual natural phenomenon is caused by an **extreme tidal range**.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Ebb Tide Block -->
+                    <div class="p-6 rounded-xl bg-indigo-900/30 border-b-4 border-indigo-400 transition duration-300 hover:scale-[1.03]">
+                        <h3 class="text-2xl font-bold text-indigo-400 mb-3 flex items-center">
+                            <i data-lucide="arrow-down-left" class="w-6 h-6 mr-3"></i> The Retreat (Ebb Tide)
+                        </h3>
+                        <p class="text-base text-slate-300">
+                            The sea water moves away from the shore during the ebb tide (the duration between high and low tide).
+                        </p>
+                        <p class="text-3xl font-extrabold text-indigo-300 mt-3">
+                            Retreats by 2–5 km
+                        </p>
+                    </div>
+                    
+                    <!-- High Tide Block -->
+                    <div class="p-6 rounded-xl bg-green-900/30 border-b-4 border-green-400 transition duration-300 hover:scale-[1.03]">
+                        <h3 class="text-2xl font-bold text-green-400 mb-3 flex items-center">
+                            <i data-lucide="arrow-up-right" class="w-6 h-6 mr-3"></i> The Return (High Tide)
+                        </h3>
+                        <p class="text-base text-slate-300">
+                            The sea water comes back to the shore, covering the exposed seabed at the time of high tide.
+                        </p>
+                        <p class="text-3xl font-extrabold text-green-300 mt-3">
+                            Comes back fully
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- FINAL CONCLUSION: Footer Summary Block -->
+            <section class="p-6 sm:p-14 rounded-3xl glass-card fade-in-up">
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-8 pb-4 text-emerald-400 border-b-4 border-cyan-500/50">
+                    Final Reflection: The Mystique of India
+                </h2>
+                <div class="bg-slate-800/70 p-8 rounded-xl border-l-4 border-cyan-400 text-center space-y-4 shadow-inner">
+                    <p class="text-xl font-medium text-cyan-300">
+                        These seven natural wonders highlight the **mystique** of the country's landscapes, each phenomenon telling its own story of nature's artistic flair and **enigmatic** charm.
+                    </p>
+                    <p class="text-lg text-slate-300 italic">
+                        They challenge our understanding of the natural world and captivate our senses. They serve as a reminder of the extraordinary forces that shape our environment, blending scientific **intrigue** with the magic of folklore.
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER: Updated with Creator and Teacher details -->
+        <footer class="text-center mt-20 py-8 border-t border-slate-700/50 text-slate-500 space-y-1">
+            <p class="text-sm">A complete compilation of India's mystifying natural phenomena. &copy; 2025. Designed with Tailwind and Lucide Icons.</p>
+            <p class="text-xs">Subject Teacher: <span class="font-semibold text-slate-300">Mrs. Pratibha Jayant mam</span></p>
+            <p class="text-xs">Creator: <span class="font-semibold text-slate-300">Anshul 8th D</span></p>
+        </footer>
+    </div>
+
+    <!-- JAVASCRIPT FOR HIGH-PERFORMANCE CANVAS AND SCROLL ANIMATIONS -->
+    <script>
+        // --- 1. HIGH-PERFORMANCE CANVAS PARTICLE SYSTEM ---
+        const canvas = document.getElementById('particleCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        const particleCount = 700; 
+        let scrollParallaxY = 0; 
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 0.8 + 0.2;
+                this.speedY = Math.random() * 0.4 + 0.1; 
+                this.color = `rgba(14, 165, 233, ${Math.random() * 0.5 + 0.2})`; // Sky Blue for particles
+            }
+            update() {
+                this.y -= this.speedY; 
+                if (this.y < 0) {
+                    this.y = canvas.height;
+                    this.x = Math.random() * canvas.width;
+                }
+            }
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                let drawY = this.y - scrollParallaxY * (this.size / 2);
+                ctx.arc(this.x, drawY, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            for (let i = 0; i < particleCount; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animate() {
+            // Clears canvas with slight transparency for trailing effect
+            ctx.fillStyle = 'rgba(3, 7, 18, 0.1)'; 
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].update();
+                particles[i].draw();
+            }
+            requestAnimationFrame(animate);
+        }
+
+        // --- 2. SCROLL ANIMATION (INTERSECTION OBSERVER) & PARALLAX ---
+        function setupAnimations() {
+            const elementsToAnimate = document.querySelectorAll('.fade-in-up'); 
+
+            if (elementsToAnimate.length > 0 && typeof IntersectionObserver !== 'undefined') {
+                 const observer = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                             entry.target.classList.add('in-view');
+                        }
+                    });
+                }, { threshold: 0.2 });
+
+                elementsToAnimate.forEach(el => observer.observe(el));
+            }
+        }
+                             // Keep observing if you want re-trigger on scroll up/down, otherwise unobserve
+                             // observer.unobserve(entry.target); 
+                        }
+                    });
+                }, {
+                    rootMargin: '0px 0px -15% 0px',
+                    threshold: 0.01 
+                });
+
+                elementsToAnimate.forEach(element => {
+                    observer.observe(element);
+                });
+            }
+
+            // Parallax Scroll Listener
+            window.addEventListener('scroll', () => {
+                scrollParallaxY = window.scrollY * 0.05; 
+            });
+        }
+        
+        // Starts the application logic
+        document.addEventListener('DOMContentLoaded', () => {
+            initParticles(); 
+            animate(); 
+            setupAnimations(); 
+            // Replace Lucide icons after DOM is loaded
+            lucide.createIcons();
+        });
+    setupAnimations();
+        initParticles();
+        animate();
+    </script>
+</body>
+</html>
