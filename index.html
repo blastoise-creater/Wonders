@@ -65,7 +65,7 @@
             transform: translateY(0);
         }
 
-        /* Image container style */
+        /* Placeholder image style with better visuals */
         .placeholder-img {
             min-height: 250px;
             width: 100%;
@@ -80,10 +80,8 @@
             border-radius: 0.75rem;
             overflow: hidden;
             position: relative;
-            /* Ensure cover is the default for all */
             background-size: cover;
             background-position: center;
-            background-repeat: no-repeat;
             opacity: 0.85;
             transition: opacity 0.3s;
         }
@@ -130,8 +128,7 @@
                     <span class="text-cyan-500 mr-3 text-4xl">1.</span> Valley of Flowers
                 </h2>
                 
-                <div class="placeholder-img h-64 mb-10 shadow-xl" 
-                    style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/0f/Valley-of-Flowers.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                <div class="placeholder-img h-64 mb-10 shadow-xl" style="background-image: url('https://placehold.co/1200x600/10b981/000000?text=Himalayan+Alpine+Meadow');">
                     <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-lg">Botanical Wonderland</p>
                 </div>
 
@@ -164,8 +161,7 @@
                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
                     <!-- Right Column: Image -->
                     <div class="lg:col-span-1 order-1 lg:order-2">
-                        <div class="placeholder-img h-full min-h-[350px] shadow-2xl" 
-                             style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/1c/Living-Root-Bridge.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                        <div class="placeholder-img h-full min-h-[350px] shadow-2xl" style="background-image: url('https://placehold.co/400x800/22c55e/000000?text=Ficus+elastica+Roots');">
                             <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-lg rotate-12">Bio-Engineering</p>
                         </div>
                     </div>
@@ -220,14 +216,9 @@
                         </p>
                     </div>
                     
-                    <!-- Image with Radial Effect (Responsive fix applied via w-80 h-80 max-w-full) -->
-                    <div class="placeholder-img w-80 h-80 max-w-full min-h-0 shadow-2xl border-2 border-red-500/50 mx-auto" 
-                        style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/19/Lonar_Crater_Lake%2C_Maharashtra%2C_India-10.jpg'); 
-                               border-radius: 50%; 
-                               background-size: cover; 
-                               background-position: center;
-                               background-repeat: no-repeat;
-                               overflow: hidden;">
+                    <!-- Image with Radial Effect -->
+                    <div class="placeholder-img min-h-[350px] shadow-2xl border-2 border-red-500/50" 
+                        style="background-image: url('https://placehold.co/800x400/cc4444/000000?text=Crater+Lake+Aerial+View'); border-radius: 50%; width: 350px; height: 350px; margin: 0 auto; ">
                         <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-full">Impact Site</p>
                     </div>
                 </div>
@@ -240,8 +231,7 @@
                     <span class="text-cyan-500 mr-3 text-4xl">4.</span> Magnetic Hills
                 </h2>
                 
-                <div class="placeholder-img h-64 mb-10 shadow-xl" 
-                     style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/13/Magnetic_Hill%2C_Ladakh.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                <div class="placeholder-img h-64 mb-10 shadow-xl" style="background-image: url('https://placehold.co/1200x600/1e3a8a/ffffff?text=Ladakh+Gravity+Road');">
                     <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-lg">Defying Gravity</p>
                 </div>
 
@@ -272,7 +262,7 @@
                 </h2>
                 
                 <div class="placeholder-img h-64 mb-10 border-green-400 border-dashed shadow-2xl shadow-green-700/50" 
-                     style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/e6/Bioluminescent_Plankton_Maldives.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; opacity: 1;">
+                     style="background-image: url('https://placehold.co/1200x600/047857/ffffff?text=Bioluminescent+Micro-Planktons'); background-size: cover; opacity: 1;">
                     <p class="font-bold text-white text-xl p-4 bg-black/70 rounded-lg shadow-2xl">Bioluminescence</p>
                 </div>
 
@@ -309,21 +299,17 @@
                         </div>
                     </div>
                     
-                    <!-- FIX: Added 'relative' class to contain the absolute overlay -->
-                    <div class="relative p-6 rounded-xl bg-teal-900/40 border-2 border-teal-400 space-y-4 shadow-xl"
-                         style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/5/5c/Sundarbans_Tiger_Reserve.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
-                        <!-- Overlay for Text Readability -->
-                        <div class="absolute inset-0 bg-teal-900/70 rounded-lg"></div>
-                        <h3 class="font-semibold text-teal-300 text-2xl text-center mb-3 border-b border-teal-700 pb-2 relative z-10">Coastal Resilience</h3>
-                        <div class="flex items-start space-x-4 relative z-10">
+                    <div class="p-6 rounded-xl bg-teal-900/40 border-2 border-teal-400 space-y-4 shadow-xl">
+                        <h3 class="font-semibold text-teal-300 text-2xl text-center mb-3 border-b border-teal-700 pb-2">Coastal Resilience</h3>
+                        <div class="flex items-start space-x-4">
                             <i data-lucide="water" class="w-6 h-6 mt-1 text-teal-300 flex-shrink-0"></i>
-                            <p class="text-base text-slate-100">
+                            <p class="text-base text-slate-300">
                                 **Erosion Control:** The mangrove roots slow down the movement of tidal waters, which helps stabilize the coastline and significantly **reduces erosion**.
                             </p>
                         </div>
-                        <div class="flex items-start space-x-4 relative z-10">
+                        <div class="flex items-start space-x-4">
                             <i data-lucide="cat" class="w-6 h-6 mt-1 text-teal-300 flex-shrink-0"></i>
-                            <p class="text-base text-slate-100">
+                            <p class="text-base text-slate-300">
                                 **Biodiversity Hotspot:** It's home to an extensive range of fauna, most notably the majestic **Bengal tiger**, along with the estuarine crocodile and Indian python.
                             </p>
                         </div>
@@ -338,11 +324,6 @@
                     <span class="text-cyan-500 mr-3 text-4xl">7.</span> Invisible Chandipur Beach
                 </h2>
                 
-                <div class="placeholder-img h-64 mb-10 shadow-xl" 
-                     style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/f5/Chandipur_Sea_Shore.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
-                    <p class="font-bold text-white text-xl p-4 bg-black/50 rounded-lg">Hide-and-Seek Sea</p>
-                </div>
-
                 <p class="text-slate-300 text-xl font-light mb-10 border-l-4 border-indigo-400 pl-4">
                     The Chandipur Beach is known for its unique feature of playing **hide-and-seek** with its visitors—a sea that disappears and reappears daily! This unusual natural phenomenon is caused by an **extreme tidal range**.
                 </p>
@@ -393,119 +374,108 @@
 
         </main>
 
-        <!-- FOOTER: Updated with Creator and Teacher details -->
-        <footer class="text-center mt-20 py-8 border-t border-slate-700/50 text-slate-500 space-y-1">
+        <!-- FOOTER -->
+        <footer class="text-center mt-20 py-8 border-t border-slate-700/50 text-slate-500">
             <p class="text-sm">A complete compilation of India's mystifying natural phenomena. &copy; 2025. Designed with Tailwind and Lucide Icons.</p>
-            <p class="text-xs">Subject Teacher: <span class="font-semibold text-slate-300">Mrs. Pratibha Jayant mam</span></p>
-            <p class="text-xs">Creator: <span class="font-semibold text-slate-300">Anshul 8th D</span></p>
         </footer>
     </div>
 
     <!-- JAVASCRIPT FOR HIGH-PERFORMANCE CANVAS AND SCROLL ANIMATIONS -->
     <script>
-        // --- 1. HIGH-PERFORMANCE CANVAS PARTICLE SYSTEM ---
-        const canvas = document.getElementById('particleCanvas');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        const particleCount = 700; 
-        let scrollParallaxY = 0; 
+    // --- 1. HIGH-PERFORMANCE CANVAS PARTICLE SYSTEM ---
+    const canvas = document.getElementById('particleCanvas');
+    const ctx = canvas.getContext('2d') || {};   // FIX: prevents crashing if context is null
 
-        function resizeCanvas() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
+    let particles = [];
+    const particleCount = 700; 
+    let scrollParallaxY = 0; 
+
+    function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    class Particle {
+        constructor() {
+            this.x = Math.random() * canvas.width;
+            this.y = Math.random() * canvas.height;
+            this.size = Math.random() * 0.8 + 0.2;
+            this.speedY = Math.random() * 0.4 + 0.1; 
+            this.color = `rgba(14, 165, 233, ${Math.random() * 0.5 + 0.2})`;
         }
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
-
-        class Particle {
-            constructor() {
+        update() {
+            this.y -= this.speedY;
+            if (this.y < 0) {
+                this.y = canvas.height;
                 this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.size = Math.random() * 0.8 + 0.2;
-                this.speedY = Math.random() * 0.4 + 0.1; 
-                this.color = `rgba(14, 165, 233, ${Math.random() * 0.5 + 0.2})`; // Sky Blue for particles
-            }
-            update() {
-                this.y -= this.speedY; 
-                if (this.y < 0) {
-                    this.y = canvas.height;
-                    this.x = Math.random() * canvas.width;
-                }
-            }
-            draw() {
-                ctx.fillStyle = this.color;
-                ctx.beginPath();
-                let drawY = this.y - scrollParallaxY * (this.size / 2);
-                ctx.arc(this.x, drawY, this.size, 0, Math.PI * 2);
-                ctx.fill();
             }
         }
-
-        function initParticles() {
-            for (let i = 0; i < particleCount; i++) {
-                particles.push(new Particle());
-            }
+        draw() {
+            if (!ctx.beginPath) return; // FIX: ensures no errors before ctx is ready
+            ctx.fillStyle = this.color;
+            ctx.beginPath();
+            let dy = this.y - scrollParallaxY * (this.size / 2);
+            ctx.arc(this.x, dy, this.size, 0, Math.PI * 2);
+            ctx.fill();
         }
+    }
 
-        function animate() {
-            // Clears canvas with slight transparency for trailing effect
-            ctx.fillStyle = 'rgba(3, 7, 18, 0.1)'; 
-            ctx.fillRect(0, 0, canvas.width, canvas.height);
+    function initParticles() {
+        particles = [];
+        for (let i = 0; i < particleCount; i++) {
+            particles.push(new Particle());
+        }
+    }
 
-            for (let i = 0; i < particles.length; i++) {
-                particles[i].update();
-                particles[i].draw();
-            }
+    function animate() {
+        if (!ctx.fillRect) {
             requestAnimationFrame(animate);
+            return;
         }
 
-        // --- 2. SCROLL ANIMATION (INTERSECTION OBSERVER) & PARALLAX ---
-        function setupAnimations() {
-            const elementsToAnimate = document.querySelectorAll('.fade-in-up'); 
+        ctx.fillStyle = 'rgba(3, 7, 18, 0.1)';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-            if (elementsToAnimate.length > 0 && typeof IntersectionObserver !== 'undefined') {
-                 const observer = new IntersectionObserver((entries, observer) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                             entry.target.classList.add('in-view');
-                        }
-                    });
-                }, { threshold: 0.2 });
-
-                elementsToAnimate.forEach(el => observer.observe(el));
-            }
-        }
-                             // Keep observing if you want re-trigger on scroll up/down, otherwise unobserve
-                             // observer.unobserve(entry.target); 
-                        }
-                    });
-                }, {
-                    rootMargin: '0px 0px -15% 0px',
-                    threshold: 0.01 
-                });
-
-                elementsToAnimate.forEach(element => {
-                    observer.observe(element);
-                });
-            }
-
-            // Parallax Scroll Listener
-            window.addEventListener('scroll', () => {
-                scrollParallaxY = window.scrollY * 0.05; 
-            });
-        }
-        
-        // Starts the application logic
-        document.addEventListener('DOMContentLoaded', () => {
-            initParticles(); 
-            animate(); 
-            setupAnimations(); 
-            // Replace Lucide icons after DOM is loaded
-            lucide.createIcons();
+        particles.forEach(p => {
+            p.update();
+            p.draw();
         });
-    setupAnimations();
+
+        requestAnimationFrame(animate);
+    }
+
+    // --- 2. SCROLL ANIMATION (INTERSECTION OBSERVER) & PARALLAX ---
+    function setupAnimations() {
+        const elements = document.querySelectorAll('.fade-in-up');
+
+        if (elements.length && typeof IntersectionObserver !== 'undefined') {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('in-view');
+                });
+            }, {
+                rootMargin: '0px 0px -15% 0px',
+                threshold: 0.01
+            });
+
+            elements.forEach(el => observer.observe(el));
+        }
+
+        window.addEventListener('scroll', () => {
+            scrollParallaxY = window.scrollY * 0.05;
+        });
+    }
+
+    // Starts the application logic
+    document.addEventListener('DOMContentLoaded', () => {
         initParticles();
         animate();
-    </script>
+        setupAnimations();
+        lucide.createIcons();
+    });
+</script>
+
 </body>
 </html>
